@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="2dp"
+    android:background="@color/plvlw_chat_content_item_background"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="6dp"
+    app:plv_mode="all"
+    app:plv_radius="16dp"
+    tools:background="#3A3A3A">
+
+    <com.easefun.polyv.livewatch.modules.chatroom.adapter.item.PLVLWChatContentTextView
+        android:id="@+id/plvlw_chat_content_actor_nick_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="275dp"
+        android:textColor="@color/plvlw_chat_content_speak_message_color"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="讲师:" />
+
+    <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout
+        android:id="@+id/plvlw_chat_content_file_share_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="#1A000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chat_content_actor_nick_tv"
+        app:plv_mode="all"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="7dp"
+        app:plv_radius="8dp">
+
+        <ImageView
+            android:id="@+id/plvlw_chat_content_file_share_iv"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/plvlw_chatroom_file_share_icon_ppt"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/plvlw_chat_content_file_share_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="239dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textSize="14sp"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/plvlw_chat_file_share_text"
+            app:layout_constraintStart_toEndOf="@+id/plvlw_chat_content_file_share_iv"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:text="分享文件分享文件分享文件分享文件分享文件分享文件.ppt" />
+
+    </com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout>
+
+</com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout>

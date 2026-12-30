@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.easefun.polyv.livecommon.ui.widget.PLVSwitchViewAnchorLayout
+        android:id="@+id/plvlw_playback_switch_layout_anchor"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/plvlw_neutral_light_black">
+
+        <FrameLayout
+            android:id="@+id/plvlw_playback_switch_layout_parent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.easefun.polyv.livecommon.ui.widget.PLVSwitchViewAnchorLayout>
+
+    <TextView
+        android:id="@+id/plvlw_playback_player_floating_playing_placeholder_tv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#2B3045"
+        android:gravity="center"
+        android:text="@string/plv_player_floating_playing"
+        android:textColor="#E4E4E4"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <!-- 回放播放器 -->
+    <com.easefun.polyv.livescenes.playback.video.PolyvPlaybackVideoView
+        android:id="@+id/plvlw_playback_video_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- 主播放器载入状态view -->
+        <com.easefun.polyv.livewatch.modules.player.widget.PLVLWVideoLoadingLayout
+            android:id="@+id/plvlw_playback_loading_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <!-- 播放失败显示的view -->
+        <include layout="@layout/plvlw_live_player_nostream_layout" />
+        <!-- 显示的logo -->
+        <com.easefun.polyv.livecommon.ui.widget.PLVPlayerLogoView
+            android:id="@+id/plvlw_playback_logo_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </com.easefun.polyv.livescenes.playback.video.PolyvPlaybackVideoView>
+    <!--子播放器view-->
+    <include
+        layout="@layout/plvlw_playback_player_sub_video_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 防盗水印 -->
+    <com.easefun.polyv.livecommon.module.modules.watermark.PLVWatermarkView
+        android:id="@+id/plvlw_playback_watermark_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="@id/plvlw_playback_switch_layout_anchor"
+        app:layout_constraintLeft_toLeftOf="@id/plvlw_playback_switch_layout_anchor"
+        app:layout_constraintRight_toRightOf="@id/plvlw_playback_switch_layout_anchor"
+        app:layout_constraintTop_toTopOf="@id/plvlw_playback_switch_layout_anchor" />
+
+    <!-- 播放失败/加载缓慢的占位View -->
+    <include layout="@layout/plvlw_live_player_error_layout" />
+
+    <!-- 弹幕布局 -->
+    <FrameLayout
+        android:id="@+id/plvlw_playback_danmu_ly"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp" />
+
+    <!-- 亮度手势提示 -->
+    <com.easefun.polyv.livewatch.modules.player.widget.PLVLWLightTipsView
+        android:id="@+id/plvlw_playback_tipsview_light"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 音量手势提示 -->
+    <com.easefun.polyv.livewatch.modules.player.widget.PLVLWVolumeTipsView
+        android:id="@+id/plvlw_playback_tipsview_volume"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 快进/回退提示 -->
+    <com.easefun.polyv.livewatch.modules.player.widget.PLVLWProgressTipsView
+        android:id="@+id/plvlw_playback_tipsview_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--重试按钮-->
+    <com.easefun.polyv.livecommon.ui.widget.PLVPlayerRetryLayout
+        android:id="@+id/plvlw_playback_player_retry_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- 控制栏 -->
+    <com.easefun.polyv.livewatch.modules.player.controller.PLVLWPlaybackMediaController
+        android:id="@+id/plvlw_playback_media_controller"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!--视频暂停和继续播放的按钮 -->
+    <ImageView
+        android:id="@+id/plvlw_play_center"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:src="@drawable/plvlw_player_play_center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectLayout
+        android:id="@+id/plvlw_playback_auto_continue_seek_time_hint_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="44dp"
+        android:background="#99000000"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="7dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:plv_mode="all"
+        app:plv_radius="14dp"
+        tools:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/plv_player_continue_play_tips_f"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/plvlw_playback_auto_continue_seek_time_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#5C9DFF"
+                android:textSize="12sp"
+                tools:text="00:00:00" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/plv_player_continue_play_tips_s"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+    </com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectLayout>
+</android.support.constraint.ConstraintLayout>

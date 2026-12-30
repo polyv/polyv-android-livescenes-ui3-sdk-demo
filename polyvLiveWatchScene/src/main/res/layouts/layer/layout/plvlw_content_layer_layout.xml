@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.easefun.polyv.livewatch.modules.content.teacherinfo.PLVLWTeacherInfoLayout
+        android:id="@+id/plvlw_teacher_info_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- 顶部互动入口 -->
+    <com.easefun.polyv.livewatch.modules.content.interacttopbar.PLVLWInteractTopBarLayout
+        android:id="@+id/plvlw_interact_top_bar_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/plvlw_teacher_info_layout"
+        android:layout_marginBottom="8dp"
+        android:layout_marginHorizontal="12dp" />
+
+    <!-- 评论上墙布局 -->
+    <com.easefun.polyv.livecommon.ui.widget.PLVToTopView
+        android:id="@+id/plvlw_chatroom_to_top_view"
+        android:layout_width="320dp"
+        android:layout_height="60dp"
+        android:layout_alignTop="@+id/plvlw_player_placeholder_view"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:visibility="gone" />
+
+    <!--连麦占位view-->
+    <View
+        android:id="@+id/plvlw_linkmic_placeholder_view"
+        android:layout_width="match_parent"
+        android:layout_height="98dp"
+        android:layout_below="@+id/plvlw_interact_top_bar_layout"
+        android:visibility="gone" />
+
+    <!--播放器占位view-->
+    <View
+        android:id="@+id/plvlw_player_placeholder_view"
+        android:layout_width="match_parent"
+        android:layout_height="212dp"
+        android:layout_below="@+id/plvlw_linkmic_placeholder_view" />
+
+    <LinearLayout
+        android:id="@+id/plvlw_tab_content_layout_parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/plvlw_player_placeholder_view"
+        android:layout_above="@+id/plvlw_playback_portrait_embed_controller"
+        android:orientation="vertical">
+
+        <!--横屏模版广告占位-->
+        <View
+            android:id="@+id/plvlw_ad_placeholder_view_l"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:visibility="gone" />
+
+        <com.easefun.polyv.livewatch.modules.content.tabcontent.PLVLWTabContentLayout
+            android:id="@+id/plvlw_tab_content_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!--竖屏满屏回放播放器控制栏-->
+    <com.easefun.polyv.livewatch.modules.player.controller.widget.PLVLWPlaybackPortraitEmbedController
+        android:id="@+id/plvlw_playback_portrait_embed_controller"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_above="@+id/plvlw_tool_bar_layout"
+        android:translationY="10dp"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <!-- 底部工具栏 -->
+    <com.easefun.polyv.livewatch.modules.content.toolbar.PLVLWToolBarLayout
+        android:id="@+id/plvlw_tool_bar_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>

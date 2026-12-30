@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/plvlw_common_popup_background_port">
+
+    <TextView
+        android:id="@+id/plvlw_chatroom_over_length_message_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/plv_chat_full_text"
+        android:textColor="@color/plvlw_more_setting_action_popup_layout_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/plvlw_chatroom_over_length_message_title_split_line"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:background="#EDEDEF"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chatroom_over_length_message_title" />
+
+    <ScrollView
+        android:id="@+id/plvlw_chatroom_over_length_message_content_sv"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@+id/plvlw_chatroom_over_length_message_copy_btn"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chatroom_over_length_message_title_split_line">
+
+        <TextView
+            android:id="@+id/plvlw_chatroom_over_length_message_text_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            tools:text="@tools:sample/lorem/random" />
+
+    </ScrollView>
+
+    <com.easefun.polyv.livecommon.ui.widget.PLVRoundRectGradientTextView
+        android:id="@+id/plvlw_chatroom_over_length_message_copy_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="36dp"
+        android:paddingHorizontal="46dp"
+        android:paddingVertical="8dp"
+        android:text="@string/plv_chat_copy"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:plvGradientMiddleColor="@color/plvlw_theme_bg_blue"
+        app:plvRadius="32dp" />
+
+</android.support.constraint.ConstraintLayout>

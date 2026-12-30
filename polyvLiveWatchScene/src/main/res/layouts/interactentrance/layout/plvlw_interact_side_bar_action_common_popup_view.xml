@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout
+        android:id="@+id/plvlw_interact_side_bar_action_icon_layout"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:background="@color/plvlw_interact_side_bar_action_background"
+        app:plv_mode="all"
+        app:plv_radius="5dp">
+
+        <ImageView
+            android:id="@+id/plvlw_interact_side_bar_action_iv"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="2dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/plvlw_interact_side_bar_card_push_icon" />
+
+        <com.easefun.polyv.livecommon.ui.widget.PLVRoundRectGradientTextView
+            android:id="@+id/plvlw_interact_side_bar_action_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="12dp"
+            android:layout_marginBottom="2dp"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:minWidth="32dp"
+            android:paddingHorizontal="2dp"
+            android:paddingVertical="1dp"
+            android:textColor="@color/plvlw_interact_side_bar_action_text"
+            android:textSize="8sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:plvGradientMiddleColor="@color/plvlw_interact_side_bar_action_text_background"
+            app:plvRadius="6dp"
+            tools:text="领取" />
+
+    </com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout>
+
+    <TextView
+        android:id="@+id/plvlw_interact_side_bar_action_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:textColor="@color/plvlw_interact_side_bar_action_name"
+        android:textSize="12sp"
+        tools:text="卡片推送" />
+
+</LinearLayout>

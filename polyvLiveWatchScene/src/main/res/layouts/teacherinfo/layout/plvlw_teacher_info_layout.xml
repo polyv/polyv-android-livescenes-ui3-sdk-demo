@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="44dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="12dp">
+
+    <ImageView
+        android:id="@+id/plvlw_back_iv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/plvlw_top_back" />
+
+    <RelativeLayout
+        android:id="@+id/plvlw_info_layout"
+        android:layout_width="136dp"
+        android:layout_height="36dp"
+        android:background="@drawable/plvlw_corner_bg_black_20"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/plvlw_avatar_iv"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/plvlw_name_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            android:layout_toRightOf="@+id/plvlw_avatar_iv"
+            android:singleLine="true"
+            android:textColor="@color/plvlw_neutral_dark_white"
+            android:textSize="@dimen/plvlw_sp_12"
+            tools:text="testtesttesttesttesttesttesttesttesttest" />
+
+        <TextView
+            android:id="@+id/plvlw_watch_count_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/plvlw_name_tv"
+            android:layout_alignLeft="@+id/plvlw_name_tv"
+            android:singleLine="true"
+            android:textColor="@color/plvlw_neutral_dark_white_60"
+            android:textSize="@dimen/plvlw_sp_10"
+            tools:text="testtesttesttesttesttesttesttesttesttest" />
+    </RelativeLayout>
+</LinearLayout>

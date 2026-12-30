@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="plvlw_watch_scene_name">直播观看</string>
+    <string name="plvlw_login_live_error_channel_id_is_empty">channelId 为空，启动直播观看页失败</string>
+    <string name="plvlw_login_live_error_viewer_id_is_empty">viewerId 为空，启动直播观看页失败</string>
+    <string name="plvlw_login_live_error_viewer_name_is_empty">viewerName 为空，启动直播观看页失败</string>
+    <string name="plvlw_login_playback_error_channel_id_is_empty">channelId 为空，启动回放观看页失败</string>
+    <string name="plvlw_login_playback_error_viewer_id_is_empty">viewerId 为空，启动回放页观看失败</string>
+    <string name="plvlw_login_playback_error_viewer_name_is_empty">viewerName 为空，启动回放观看页失败</string>
+    <string name="plvlw_chatroom_red_paper_receive">领取</string>
+    <string name="plvlw_chatroom_red_paper_result_receive">领取了</string>
+    <string name="plvlw_chatroom_login_message_single">欢迎 %s 加入直播间</string>
+    <string name="plvlw_chatroom_login_message_multiple">欢迎 %s 等%s人加入</string>
+    <string name="plvlw_chatroom_quiz_hint_title">提问频道</string>
+    <string name="plvlw_chatroom_quiz_hint_content">你已进入专属的提问频道，提问内容不会公开</string>
+    <string name="plvlw_tool_bar_chat_input_hint">聊一聊</string>
+    <string name="plvlw_chat_pinned_announcement_span_text">公告</string>
+    <string name="plvlw_chat_pinned_announcement_image_alt">[图片]</string>
+    <string name="plvlw_interact_action_default_title">互动功能</string>
+    <string name="plvlw_interact_card_push_title">卡片推送</string>
+    <string name="plvlw_interact_card_push_receive">领取</string>
+    <string name="plvlw_interact_lottery_title">抽奖</string>
+    <string name="plvlw_interact_questionnaire_title">问卷</string>
+    <string name="plvlw_interact_questionnaire_icon_text">填问卷</string>
+    <string name="plvlw_product_push_hot_effect_text_normal">热卖中</string>
+    <string name="plvlw_product_push_hot_effect_text_finance">选购中</string>
+    <string name="plvlw_product_push_hot_effect_text_job">投递中</string>
+    <string name="plvlw_live_room_watch_count">%s观看</string>
+    <string name="plvlw_interact_top_bar_multi_venue_title">选择分会场</string>
+    <string name="plvlw_interact_top_bar_multi_venue_count_label">会场直播间：</string>
+    <string name="plvlw_interact_top_bar_multi_venue_start_time">%s开播</string>
+    <string name="plvlw_interact_top_bar_multi_venue_view_count">%s次观看</string>
+    <string name="plvlw_more_bit_rate_switch_toast_start">正在为您切换到 %s 清晰度，请耐心等待~</string>
+    <string name="plvlw_more_bit_rate_switch_toast_finish">您已成功切换到 %s 清晰度</string>
+    <string name="plvlw_more_line_switch_toast_start">正在为您切换到 %s，请耐心等待~</string>
+    <string name="plvlw_more_line_switch_toast_finish">您已成功切换到 %s</string>
+    <string name="plvlw_more_speed_switch_toast">已切换为%s倍速度播放</string>
+    <string name="plvlw_linkmic_camera_front_back">摄像头翻转</string>
+</resources>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/plvlw_common_popup_background_port">
+
+    <TextView
+        android:id="@+id/plvlw_interact_top_bar_intro_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/plv_live_intro"
+        android:textColor="@color/plvlw_common_popup_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="15dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_interact_top_bar_intro_title">
+
+        <RelativeLayout
+            android:id="@+id/plvlw_desc_parent_ly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp">
+
+            <android.support.constraint.ConstraintLayout
+                android:id="@+id/plvlw_desc_top_ly"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/plvlw_interact_top_bar_intro_card_background"
+                android:paddingHorizontal="15dp"
+                android:paddingVertical="16dp">
+
+                <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundImageView
+                    android:id="@+id/plvlw_live_cover_iv"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/plvlw_desc_img_avatar_default"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:plv_radius_iv="8dp" />
+
+                <TextView
+                    android:id="@+id/plvlw_title_tv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:gravity="start"
+                    android:textColor="@color/plvlw_interact_top_bar_intro_card_title"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/plvlw_live_cover_iv"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="直播标题直播标题直播标题直播标题直播标题直播标题直播标题直播标题直播标题直播标题" />
+
+                <LinearLayout
+                    android:id="@+id/plvlw_title_ly"
+                    android:layout_width="wrap_content"
+                    android:layout_height="22dp"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    app:layout_constraintStart_toStartOf="@+id/plvlw_title_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/plvlw_title_tv">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="5dp"
+                        android:paddingTop="3dp"
+                        android:paddingRight="5dp"
+                        android:paddingBottom="3dp"
+                        android:background="@drawable/plvlw_desc_bg_status_red_10"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <com.easefun.polyv.livecommon.ui.widget.PLVWaveLoadingView
+                            android:id="@+id/plvlw_status_wv"
+                            android:layout_width="12dp"
+                            android:layout_height="12dp"
+                            app:barColor="@color/plvlw_function_color_red"
+                            app:barCount="3"
+                            android:layout_marginRight="2dp"
+                            android:visibility="gone"
+                            tools:visibility="visible"
+                            app:barPadding="2dp" />
+
+                        <TextView
+                            android:id="@+id/plvlw_status_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/plvlw_function_color_red"
+                            android:textSize="10sp"
+                            android:visibility="gone"
+                            tools:visibility="visible"
+                            tools:text="@string/plv_player_toast_no_live" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/plvlw_start_time_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/plvlw_interact_top_bar_intro_card_time"
+                        android:textSize="12sp"
+                        tools:text="2023.09.06 14:00" />
+
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/plvlw_split_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@color/plvlw_interact_top_bar_intro_card_split_line"
+                    app:layout_constraintTop_toBottomOf="@+id/plvlw_title_ly" />
+
+                <TextView
+                    android:id="@+id/plvlw_publisher_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/plvlw_split_view"
+                    android:layout_marginTop="12dp"
+                    android:drawableStart="@drawable/plvlw_desc_icon_publisher"
+                    android:drawablePadding="4dp"
+                    android:drawableTint="@color/plvlw_interact_top_bar_intro_card_speaker_icon"
+                    android:ellipsize="end"
+                    android:maxEms="12"
+                    android:singleLine="true"
+                    android:textColor="@color/plvlw_interact_top_bar_intro_card_speaker_name"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/plvlw_split_view"
+                    tools:text="主持人主持人主持人主持人主持人主持人" />
+
+                <!--观看数-->
+                <TextView
+                    android:id="@+id/plvlw_viewer_count_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/plvlw_interact_top_bar_intro_card_viewer_count"
+                    android:textSize="12sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/plvlw_split_view"
+                    tools:text="1.2w观看" />
+            </android.support.constraint.ConstraintLayout>
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>

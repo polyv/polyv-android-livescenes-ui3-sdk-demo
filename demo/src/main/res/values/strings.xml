@@ -1,0 +1,30 @@
+<resources>
+
+    <string name="plv_app_name">多场景UI3.0</string>
+
+    <string name="plv_login">登录</string>
+    <string name="plv_login_head_info">POLYV&#160;&#160;Watch Live</string>
+    <string name="plv_entrance_watch">Watch Live\n(Landscape/Portrait)</string>
+    <string name="plv_login_landscape">Landscape</string>
+    <string name="plv_login_portrait">Portrait</string>
+    <string name="plv_login_follow_channel">Use channel settings</string>
+    <string name="plv_login_userId">用户ID</string>
+    <string name="plv_login_vid">视频ID</string>
+    <string name="plv_login_channelId">频道ID</string>
+    <string name="plv_login_appId">APP ID</string>
+    <string name="plv_login_appSecret">APP Secret</string>
+    <string name="plv_login_waiting">正在登录中，请稍等…</string>
+
+    <!--手机开播登录页多语言适配-->
+    <string name="plv_login_streamer_live_broadcast">Mobile Live Broadcast</string>
+    <string name="plv_login_streamer_enter_channel_number">Please enter the channel number</string>
+    <string name="plv_login_streamer_enter_password">Please enter the password</string>
+    <string name="plv_login_streamer_enter_nickname">Please enter your nickname</string>
+    <string name="plv_login_streamer_login">Login</string>
+    <string name="plv_login_streamer_remember_password">Remember password</string>
+    <string name="plv_login_streamer_read_and_agree">I have read and agree to&#160;</string>
+    <string name="plv_login_streamer_privacy_policy">Privacy Policy&#160;</string>
+    <string name="plv_login_streamer_and">and&#160;</string>
+    <string name="plv_login_streamer_user_agreement">User Agreement</string>
+    <string name="plv_login_streamer_check_the_agreement">Please check the agreement</string>
+</resources>

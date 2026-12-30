@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="40dp"
+    android:paddingVertical="2dp">
+
+    <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout
+        android:id="@+id/plvlw_reward_message_background"
+        android:layout_width="146dp"
+        android:layout_height="36dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:plv_mode="all"
+        app:plv_radius="18dp"
+        tools:background="#995B46FF" />
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/plvlw_reward_message_avatar_iv"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginStart="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/plvlw_desc_img_avatar_default" />
+
+    <TextView
+        android:id="@+id/plvlw_reward_message_nick_tv"
+        android:layout_width="58dp"
+        android:layout_height="17dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/plvlw_reward_message_nick_text"
+        android:textSize="12sp"
+        app:layout_constraintStart_toEndOf="@+id/plvlw_reward_message_avatar_iv"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="观众昵称观众昵称" />
+
+    <TextView
+        android:id="@+id/plvlw_reward_message_gift_tv"
+        android:layout_width="58dp"
+        android:layout_height="14dp"
+        android:layout_marginStart="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/plvlw_reward_message_gift_text"
+        android:textSize="10sp"
+        app:layout_constraintStart_toEndOf="@+id/plvlw_reward_message_avatar_iv"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_reward_message_nick_tv"
+        tools:text="赠送礼物礼物礼物礼物" />
+
+    <ImageView
+        android:id="@+id/plvlw_reward_message_gift_iv"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/plvlw_reward_message_background"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/plvlw_reward_message_gift_count_multiple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginBottom="6dp"
+        android:shadowColor="#4D000000"
+        android:shadowRadius="6"
+        android:text="x"
+        android:textColor="#FFFFFF"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toBottomOf="@+id/plvlw_reward_message_background"
+        app:layout_constraintStart_toEndOf="@+id/plvlw_reward_message_background" />
+
+    <TextView
+        android:id="@+id/plvlw_reward_message_gift_count_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:shadowColor="#4D000000"
+        android:shadowRadius="6"
+        android:textColor="#FFFFFF"
+        android:textSize="24dp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/plvlw_reward_message_gift_count_multiple"
+        app:layout_constraintStart_toEndOf="@+id/plvlw_reward_message_gift_count_multiple"
+        tools:text="123" />
+
+</android.support.constraint.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dm_10">10dp</dimen>
+    <dimen name="dm_20">20dp</dimen>
+    <dimen name="dm_30">30dp</dimen>
+    <dimen name="dm_42">42dp</dimen>
+    <dimen name="dm_48">48dp</dimen>
+    <dimen name="dm_307">307dp</dimen>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/plvlw_theme_bg_blue_merge_dark_70">
+
+    <com.easefun.polyv.livewatch.scenes.PLVLWWatchLayout
+        android:id="@+id/plvlw_watch_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</FrameLayout>

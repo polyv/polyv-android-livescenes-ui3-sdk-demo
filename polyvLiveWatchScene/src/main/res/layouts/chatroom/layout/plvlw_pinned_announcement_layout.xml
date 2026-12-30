@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/plvlw_pinned_announcement_background"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="3dp"
+    app:plv_mode="all"
+    app:plv_radius="12dp">
+
+    <com.easefun.polyv.livewatch.modules.chatroom.widget.PLVLWPinnedAnnouncementTextView
+        android:id="@+id/plvlw_pinned_announcement_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="@color/plvlw_pinned_announcement_text"
+        android:textSize="14sp"
+        tools:text="直播置顶公告文本     " />
+
+    <ImageView
+        android:id="@+id/plvlw_pinned_announcement_close_iv"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginBottom="1dp"
+        android:src="@drawable/plvlw_chatroom_pinned_announcement_close_icon"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout>

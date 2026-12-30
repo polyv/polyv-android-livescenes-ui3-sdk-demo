@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/plvlw_playback_controller_port_parent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@null"
+    android:visibility="visible">
+
+    <FrameLayout
+        android:id="@+id/plvlw_playback_controller_port_ly_gradient"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_gravity="bottom"
+            android:scaleType="fitXY"
+            android:src="@drawable/plvlw_controller_video_bottom_portrait_gradient" />
+    </FrameLayout>
+
+    <android.support.constraint.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="8dp">
+
+        <ImageView
+            android:id="@+id/plvlw_playback_controller_port_iv_play_pause"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="8dp"
+            android:padding="8dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_play_and_pause_selector"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/plvlw_playback_controller_port_ly_time_1"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginStart="8dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/plvlw_playback_controller_port_iv_play_pause"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_goneMarginStart="12dp">
+
+            <TextView
+                android:id="@+id/plvlw_playback_controller_port_tv_currenttime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00:00"
+                android:textColor="@color/plvlw_neutral_dark_white"
+                android:textSize="@dimen/plvlw_sp_10" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="26dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/plvlw_playback_controller_port_ly_time_2"
+            app:layout_constraintStart_toEndOf="@+id/plvlw_playback_controller_port_ly_time_1"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <SeekBar
+                android:id="@+id/plvlw_playback_controller_port_sb_playprogress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:focusable="true"
+                android:max="1000"
+                android:maxHeight="2dp"
+                android:minHeight="2dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:progress="0"
+                android:progressDrawable="@drawable/plvlw_sb_bg_drawable"
+                android:secondaryProgress="0"
+                android:thumb="@drawable/plvlw_sb_thumb"
+                android:thumbOffset="0dp" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/plvlw_playback_controller_port_ly_time_2"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginEnd="8dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/plvlw_playback_controller_port_iv_danmu_switch"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_goneMarginEnd="12dp">
+
+            <TextView
+                android:id="@+id/plvlw_playback_controller_port_tv_totaltime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00:00"
+                android:textColor="@color/plvlw_neutral_dark_white"
+                android:textSize="@dimen/plvlw_sp_10" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/plvlw_playback_controller_port_iv_danmu_switch"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="8dp"
+            android:padding="8dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_danmu_switch_selector"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/plvlw_playback_controller_port_iv_full_screen" />
+
+        <ImageView
+            android:id="@+id/plvlw_playback_controller_port_iv_full_screen"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="8dp"
+            android:padding="8dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_fullscreen"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+    </android.support.constraint.ConstraintLayout>
+</RelativeLayout>

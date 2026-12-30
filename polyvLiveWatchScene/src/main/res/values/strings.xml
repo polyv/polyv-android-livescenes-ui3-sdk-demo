@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="plvlw_watch_scene_name">Watch Scene</string>
+    <string name="plvlw_login_live_error_channel_id_is_empty">ChannelId is empty, failed to start live streaming viewing page</string>
+    <string name="plvlw_login_live_error_viewer_id_is_empty">ViewerId is empty, failed to start live streaming viewing page</string>
+    <string name="plvlw_login_live_error_viewer_name_is_empty">ViewerName is empty, failed to start live streaming viewing page</string>
+    <string name="plvlw_login_playback_error_channel_id_is_empty">ChannelId is empty, failed to start playback viewing page</string>
+    <string name="plvlw_login_playback_error_viewer_id_is_empty">ViewerId is empty, failed to start playback page viewing</string>
+    <string name="plvlw_login_playback_error_viewer_name_is_empty">The viewerName is empty, and the playback of the viewing page failed to start</string>
+    <string name="plvlw_chatroom_red_paper_receive">Receive</string>
+    <string name="plvlw_chatroom_red_paper_result_receive">received</string>
+    <string name="plvlw_chatroom_login_message_single">Welcome %s join</string>
+    <string name="plvlw_chatroom_login_message_multiple">Welcome %s and other %s people join</string>
+    <string name="plvlw_chatroom_quiz_hint_title">Quiz Channel</string>
+    <string name="plvlw_chatroom_quiz_hint_content">You have entered the exclusive question channel, and the question content will not be published</string>
+    <string name="plvlw_tool_bar_chat_input_hint">Join chat</string>
+    <string name="plvlw_chat_pinned_announcement_span_text">Announcement</string>
+    <string name="plvlw_chat_pinned_announcement_image_alt">[Image]</string>
+    <string name="plvlw_interact_action_default_title">Interactive function</string>
+    <string name="plvlw_interact_card_push_title">Card</string>
+    <string name="plvlw_interact_card_push_receive">Receive</string>
+    <string name="plvlw_interact_lottery_title">Lottery</string>
+    <string name="plvlw_interact_questionnaire_title">Questionnaire</string>
+    <string name="plvlw_interact_questionnaire_icon_text">Questionnaire</string>
+    <string name="plvlw_product_push_hot_effect_text_normal">On Sale</string>
+    <string name="plvlw_product_push_hot_effect_text_finance">Purchasing</string>
+    <string name="plvlw_product_push_hot_effect_text_job">In Transit</string>
+    <string name="plvlw_live_room_watch_count">%s watching</string>
+    <string name="plvlw_interact_top_bar_multi_venue_title">Select sub venue</string>
+    <string name="plvlw_interact_top_bar_multi_venue_count_label">Live streaming room at the venue:</string>
+    <string name="plvlw_interact_top_bar_multi_venue_start_time">%s broadcasting</string>
+    <string name="plvlw_interact_top_bar_multi_venue_view_count">%s views</string>
+    <string name="plvlw_more_bit_rate_switch_toast_start">Switching to %s resolution for you, please be patient~</string>
+    <string name="plvlw_more_bit_rate_switch_toast_finish">You have successfully switched to %s clarity</string>
+    <string name="plvlw_more_line_switch_toast_start">Switching to %s for you, please be patient~</string>
+    <string name="plvlw_more_line_switch_toast_finish">You have successfully switched to %s</string>
+    <string name="plvlw_more_speed_switch_toast">Switched to play at %s times the speed</string>
+    <string name="plvlw_linkmic_camera_front_back">camera flip</string>
+</resources>

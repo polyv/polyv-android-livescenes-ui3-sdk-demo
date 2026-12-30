@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="plvlw_watch_scene_name">생방송 시청</string>
+    <string name="plvlw_login_live_error_channel_id_is_empty">channelId가 비어 있습니다. 라이브 보기 페이지를 시작하는 데 실패했습니다.</string>
+    <string name="plvlw_login_live_error_viewer_id_is_empty">viewerId가 비어 있습니다. 라이브 보기 페이지를 시작하지 못했습니다.</string>
+    <string name="plvlw_login_live_error_viewer_name_is_empty">viewerName이 비어 있습니다. 라이브 보기 페이지를 시작하는 데 실패했습니다.</string>
+    <string name="plvlw_login_playback_error_channel_id_is_empty">channelId가 비어 있습니다. 보기 페이지 재생을 시작하지 못했습니다.</string>
+    <string name="plvlw_login_playback_error_viewer_id_is_empty">viewerId가 비어 있습니다. 재생 시작 페이지 보기 실패</string>
+    <string name="plvlw_login_playback_error_viewer_name_is_empty">viewerName이 비어 있습니다. 보기 페이지 재생을 시작하지 못했습니다.</string>
+    <string name="plvlw_chatroom_red_paper_receive">수령</string>
+    <string name="plvlw_chatroom_red_paper_result_receive">받았어</string>
+    <string name="plvlw_chatroom_login_message_single">%s 라이브 가입을 환영합니다.</string>
+    <string name="plvlw_chatroom_login_message_multiple">%s 등%s명의 가입을 환영합니다</string>
+    <string name="plvlw_chatroom_quiz_hint_title">질문 채널</string>
+    <string name="plvlw_chatroom_quiz_hint_content">당신은 이미 전속 질문 채널에 들어갔습니다. 질문 내용은 공개되지 않습니다</string>
+    <string name="plvlw_tool_bar_chat_input_hint">얘기 좀 해요</string>
+    <string name="plvlw_chat_pinned_announcement_span_text">공지</string>
+    <string name="plvlw_chat_pinned_announcement_image_alt">[그림]</string>
+    <string name="plvlw_interact_action_default_title">상호 작용 기능</string>
+    <string name="plvlw_interact_card_push_title">카드 푸시</string>
+    <string name="plvlw_interact_card_push_receive">수령</string>
+    <string name="plvlw_interact_lottery_title">추첨</string>
+    <string name="plvlw_interact_questionnaire_title">설문지</string>
+    <string name="plvlw_interact_questionnaire_icon_text">설문지를 작성하다</string>
+    <string name="plvlw_product_push_hot_effect_text_normal">잘 팔리고 있다</string>
+    <string name="plvlw_product_push_hot_effect_text_finance">선택 구매 중</string>
+    <string name="plvlw_product_push_hot_effect_text_job">배달 중</string>
+    <string name="plvlw_live_room_watch_count">%s 보기</string>
+    <string name="plvlw_interact_top_bar_multi_venue_title">분회장 선택</string>
+    <string name="plvlw_interact_top_bar_multi_venue_count_label">회장 생방송실:</string>
+    <string name="plvlw_interact_top_bar_multi_venue_start_time">%s 방송 시작</string>
+    <string name="plvlw_interact_top_bar_multi_venue_view_count">%s회 관람</string>
+    <string name="plvlw_more_bit_rate_switch_toast_start">%s 해상도로 전환하는 중입니다. 기다려 주십시오~</string>
+    <string name="plvlw_more_bit_rate_switch_toast_finish">%s 선명도로 성공적으로 전환했습니다.</string>
+    <string name="plvlw_more_line_switch_toast_start">%s(으)로 전환하는 중입니다. 기다려 주십시오~</string>
+    <string name="plvlw_more_line_switch_toast_finish">%s(으)로 성공적으로 전환했습니다.</string>
+    <string name="plvlw_more_speed_switch_toast">%s 배 속도 재생으로 전환됨</string>
+    <string name="plvlw_linkmic_camera_front_back">카메라 뒤집기.</string>
+</resources>

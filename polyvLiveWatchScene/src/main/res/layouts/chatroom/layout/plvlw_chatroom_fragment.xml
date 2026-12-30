@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <android.support.constraint.Guideline
+        android:id="@+id/plvlw_chatroom_layout_guideline_max_width_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="327dp" />
+
+    <android.support.constraint.Barrier
+        android:id="@+id/plvlw_chatroom_layout_barrier_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="start"
+        app:constraint_referenced_ids="plvlw_interact_side_bar_layout,plvlw_product_push_card_layout,plvlw_chatroom_layout_guideline_max_width_right" />
+
+    <com.easefun.polyv.livewatch.modules.content.interactsidebar.product.PLVLWProductPushCardLayout
+        android:id="@+id/plvlw_product_push_card_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.easefun.polyv.livewatch.modules.content.interactsidebar.PLVLWInteractSideBarLayout
+        android:id="@+id/plvlw_interact_side_bar_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="6dp"
+        app:layout_constraintBottom_toTopOf="@+id/plvlw_product_push_card_layout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_goneMarginBottom="0dp" />
+
+    <com.easefun.polyv.livewatch.modules.chatroom.widget.PLVLWChatTopMessageBar
+        android:id="@+id/plvlw_chat_top_message_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/plvlw_chat_playback_tips_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/plvlw_chatroom_playback_v_bg"
+        android:gravity="center"
+        android:minWidth="258dp"
+        android:padding="8dp"
+        android:text="@string/plv_chat_playback_tips"
+        android:textColor="#FF333333"
+        android:textSize="12sp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <com.easefun.polyv.livewatch.modules.chatroom.content.PLVLWChatContentLayout
+        android:id="@+id/plvlw_chat_content_layout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/plvlw_chatroom_layout_barrier_right"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chat_top_message_bar"
+        tools:background="#172449" />
+
+    <com.easefun.polyv.livewatch.modules.chatroom.widget.PLVLWRewardMessageLayout
+        android:id="@+id/plvlw_reward_message_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        app:layout_constraintEnd_toEndOf="@+id/plvlw_chat_content_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/plvlw_chat_content_layout" />
+
+</android.support.constraint.ConstraintLayout>

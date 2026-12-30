@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/plvlw_common_popup_background_port">
+
+    <TextView
+        android:id="@+id/plvlw_more_switch_language_title_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/plv_live_language_switch"
+        android:textColor="@color/plvlw_more_setting_action_popup_layout_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="27dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_more_switch_language_title_tv">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:divider="@drawable/plv_linear_layout_divider_space_8dp"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:showDividers="middle">
+
+            <TextView
+                android:id="@+id/plvlw_more_switch_language_zh_hans"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/plvlw_more_setting_popup_layout_selectable_item_background"
+                android:gravity="center"
+                android:text="@string/plv_live_language_switch_zh"
+                android:textColor="@color/plvlw_more_setting_popup_layout_selectable_item_text"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/plvlw_more_switch_language_zh_hant"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/plvlw_more_setting_popup_layout_selectable_item_background"
+                android:gravity="center"
+                android:text="@string/plv_live_language_switch_tc"
+                android:textColor="@color/plvlw_more_setting_popup_layout_selectable_item_text"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/plvlw_more_switch_language_jp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/plvlw_more_setting_popup_layout_selectable_item_background"
+                android:gravity="center"
+                android:text="@string/plv_live_language_switch_jp"
+                android:textColor="@color/plvlw_more_setting_popup_layout_selectable_item_text"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/plvlw_more_switch_language_ko"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/plvlw_more_setting_popup_layout_selectable_item_background"
+                android:gravity="center"
+                android:text="@string/plv_live_language_switch_ko"
+                android:textColor="@color/plvlw_more_setting_popup_layout_selectable_item_text"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/plvlw_more_switch_language_en"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/plvlw_more_setting_popup_layout_selectable_item_background"
+                android:gravity="center"
+                android:text="@string/plv_live_language_switch_en"
+                android:textColor="@color/plvlw_more_setting_popup_layout_selectable_item_text"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>

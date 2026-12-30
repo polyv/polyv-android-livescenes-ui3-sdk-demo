@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#1B202D">
+
+    <com.easefun.polyv.livecommon.ui.widget.blurview.PLVBlurView
+        android:id="@+id/blur_ly"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:plv_blurOverlayColor="#BF1B202D" />
+
+    <android.support.constraint.ConstraintLayout
+        android:id="@+id/plvls_more_setting_select_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/plvls_more_setting_exit_separator"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/plvls_more_setting_title_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="14dp"
+            android:text="@string/plv_live_more"
+            android:textColor="#F0F1F5"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/plvls_more_setting_title_separator"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="8dp"
+            android:background="#1AF0F1F5"
+            app:layout_constraintTop_toBottomOf="@+id/plvls_more_setting_title_tv" />
+
+
+        <ScrollView
+            android:id="@+id/plvsa_more_settings_sv"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="15dp"
+            android:fillViewport="true"
+            android:scrollbars="none"
+            app:layout_constraintTop_toBottomOf="@+id/plvls_more_setting_title_separator"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <android.support.constraint.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/plvls_more_settings_base_tv"
+                    android:text="@string/plv_live_more_base"
+                    android:textSize="14sp"
+                    android:textColor="#FFF0F1F5"
+                    android:layout_marginLeft="30dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+
+                <GridLayout
+                    android:id="@+id/plvls_more_settings_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:columnCount="4"
+                    app:layout_constraintTop_toBottomOf="@id/plvls_more_settings_base_tv">
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_beauty_item_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_setting_beauty_icon" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_beauty_selector_beauty_title"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_share_screen_item_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/plvls_more_share_screen_iv"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_streamer_share_screen_selector" />
+
+                        <TextView
+                            android:id="@+id/plvls_more_share_screen_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plvls_streamer_sharescreen_start"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_bitrate_item_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_setting_bitrate_icon" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_player_definition"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_share_item_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_more_share" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_live_share"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_kick_banned_users_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/plvls_more_kick_banned_users_iv"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plv_kick_banned_icon" />
+
+                        <TextView
+                            android:id="@+id/plvls_more_kick_banned_users_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_live_more_kick_banned_users"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_push_downgrade_item_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:visibility="visible">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_live_room_push_downgrade_preference_icon" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_push_downgrade_preference_title"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_mix_item_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_setting_mix_layout_icon" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_streamer_mix_layout"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_virtual_bg_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_live_room_setting_live_vbg" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_streamer_virtual_background"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_denoise_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_live_room_setting_denoise_layout_icon" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_streamer_denoise_setting_title"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_setting_external_audio_input_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_live_room_setting_external_audio_input_layout_icon" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/plv_streamer_external_audio_input_title"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <!--  placeholder  -->
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1" />
+
+                </GridLayout>
+
+                <TextView
+                    android:id="@+id/plvls_more_settings_interact_tv"
+                    android:text="@string/plv_live_more_interact"
+                    app:layout_constraintTop_toBottomOf="@+id/plvls_more_settings_layout"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="21dp"
+                    android:textSize="14sp"
+                    android:textColor="#FFF0F1F5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <GridLayout
+                    android:id="@+id/plvls_more_settings_interact_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="4"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="14dp"
+                    android:paddingBottom="34dp"
+                    app:layout_constraintTop_toBottomOf="@+id/plvls_more_settings_interact_tv"
+                    app:layout_constraintLeft_toLeftOf="parent">
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_interact_signin_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginEnd="4dp"
+                        android:gravity="center_horizontal"
+                        android:layout_marginBottom="6dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/plvls_more_interact_signin_iv"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_more_interact_signin" />
+
+                        <TextView
+                            android:id="@+id/plvls_more_interact_signin_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="@string/plv_live_more_interact_signin"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_interact_lucky_bag_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginEnd="4dp"
+                        android:gravity="center_horizontal"
+                        android:layout_marginBottom="6dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/plvls_more_interact_lucky_bag_iv"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_more_interact_lucky_bag" />
+
+                        <TextView
+                            android:id="@+id/plvls_more_interact_lucky_bag_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="@string/plv_live_more_interact_lucky_bag"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_interact_answer_card_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginEnd="4dp"
+                        android:gravity="center_horizontal"
+                        android:layout_marginBottom="6dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/plvls_more_interact_answer_card_iv"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_more_interact_answer_card_filled" />
+
+                        <TextView
+                            android:id="@+id/plvls_more_interact_answer_card_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="@string/plv_live_more_interact_answer_card"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/plvls_more_interact_quick_answer_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginEnd="4dp"
+                        android:gravity="center_horizontal"
+                        android:layout_marginBottom="6dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/plvls_more_interact_quick_answer_iv"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:src="@drawable/plvls_more_interact_quick_answer" />
+
+                        <TextView
+                            android:id="@+id/plvls_more_interact_quick_answer_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="@string/plv_live_more_interact_quick_answer"
+                            android:textColor="#99F0F1F5"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <!--  placeholder  -->
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1" />
+
+                    <!--  placeholder  -->
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1" />
+
+                    <!--  placeholder  -->
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1" />
+                </GridLayout>
+
+            </android.support.constraint.ConstraintLayout>
+
+        </ScrollView>
+
+    </android.support.constraint.ConstraintLayout>
+
+    <com.easefun.polyv.livestreamer.modules.liveroom.PLVLSBitrateLayout
+        android:id="@+id/plvls_more_setting_bitrate_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/plvls_more_setting_exit_separator"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.easefun.polyv.livestreamer.modules.liveroom.PLVLSMixLayout
+        android:id="@+id/plvls_more_setting_mix_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/plvls_more_setting_exit_separator"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.easefun.polyv.livestreamer.modules.liveroom.PLVLSPushDowngradePreferenceLayout
+        android:id="@+id/plvls_more_push_downgrade_preference_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/plvls_more_setting_exit_separator"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.easefun.polyv.livestreamer.modules.liveroom.PLVLSDenoisePreferenceLayout
+        android:id="@+id/plvls_more_setting_denoise_preference_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/plvls_more_setting_exit_separator"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.easefun.polyv.livestreamer.modules.liveroom.PLVLSExternalAudioInputPreferenceLayout
+        android:id="@+id/plvls_more_setting_external_audio_input_preference_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/plvls_more_setting_exit_separator"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/plvls_more_setting_exit_separator"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="7dp"
+        android:background="#0DF0F1F5"
+        app:layout_constraintBottom_toTopOf="@+id/plvls_more_setting_exit_tv" />
+
+    <TextView
+        android:id="@+id/plvls_more_setting_exit_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:drawableLeft="@drawable/plvls_setting_exit"
+        android:drawablePadding="6dp"
+        android:padding="6dp"
+        android:text="@string/plv_live_logout"
+        android:textColor="#FF6363"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <android.support.constraint.Group
+        android:id="@+id/plvls_more_setting_exit_group"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:constraint_referenced_ids="plvls_more_setting_exit_separator, plvls_more_setting_exit_tv" />
+</android.support.constraint.ConstraintLayout>

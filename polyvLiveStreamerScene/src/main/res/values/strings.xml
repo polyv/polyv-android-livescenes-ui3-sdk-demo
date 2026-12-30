@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="plvls_app_name">POLYV Live</string>
+
+    <string name="plvls_document_upload_tips">
+        1. 18:00-19:00 is the peak upload period, and the queue time is long. Please upload during the off-peak period;
+        \n2. The maximum document size is 500M, no more than 1000 pages;
+        \n3. Only supports unencrypted ppt, pptx, pdf, doc, docx, xls, xlsx, wps, jpg, jpeg, png formats without audio and video;
+        \n4. For wps or documents containing special fonts or paid fonts, please convert them to pdf first and then upload them
+    </string>
+    <string name="plvls_document_upload_choose_convert_type">Please select a transcoding method</string>
+    <string name="plvls_document_upload_choose_convert_type_hint">
+        Fast transcoding: without PPT animation effects, the speed is faster
+        \nAnimation transcoding: Contains PPT animation effects, slower speed, only supports PPT saved by Microsoft Office
+    </string>
+    <string name="plvls_document_no_live_please_wait">The live has not started yet, please wait a moment</string>
+
+    <string name="plvls_document_usage_not_permeitted">Only those who are authorized can use the lesson function</string>
+    <string name="plvls_document_fast_transcoding">Fast transcoding</string>
+    <string name="plvls_document_animation_transcoding">Animation transcoding (slower)</string>
+    <string name="plvls_document_upload_continue_hint">There is a document uploaded locally that was interrupted last time, whether to re-upload</string>
+    <string name="plvls_document_convert_fail_hint">Encrypted documents are not currently supported, please ensure that the document is decrypted or convert to a PDF file and try again. If it cannot be solved, please contact customer service.</string>
+    <string name="plvls_document_reupload">Re-upload</string>
+    <string name="plvls_document_all">All documents<xliff:g>&#160;</xliff:g></string>
+    <string name="plvls_document_number">%s in total</string>
+    <string name="plvls_document_page">Total %s pages</string>
+    <string name="plvls_document_add_whiteboard_success_hint">Added whiteboard successfully</string>
+    <string name="plvls_document_upload_status_failed">Upload failed</string>
+    <string name="plvls_document_upload_status_success">Uploaded successfully, pending transcoding</string>
+    <string name="plvls_document_upload_status_converting">transcoding</string>
+    <string name="plvls_document_upload_status_convert_fail">Unable to decode</string>
+    <string name="plvls_document_upload_status_convert_animate_loss">The animation effect is lost, which does not affect the use</string>
+    <string name="plvls_document_upload_retry">Retry</string>
+    <string name="plvls_document_upload_help">Help</string>
+    <string name="plvls_document_upload_hint">Upload Rules</string>
+    <string name="plvls_document_go_back_view_all_hint">Back to view all documents</string>
+
+    <string name="plvls_manager_chatroom_title_tv_name">Admin private chat</string>
+    <string name="plvls_manager_chatroom_more_message_scroll_to_bottom">Return to bottom</string>
+    <string name="plvls_manager_chatroom_more_message_has_unread_message">{} new messages</string>
+    <string name="plvls_manager_chatroom_unread_message_notify">You currently have {} private chat messages, please check them in time</string>
+    <string name="plvls_manager_chatroom_input_tv_hint_network_disconnect">There is currently no network, please set up the network before participating in the interaction</string>
+    <string name="plvls_manager_chatroom_input_hint_check_network">Please check your network</string>
+    <string name="plvls_manager_chatroom_private_chat_hint">private chat</string>
+
+    <!--登录-->
+    <string name="plvls_login_streamer_error_activity_is_null" translatable="false">activity 为空，启动手机开播三分屏页失败！</string>
+    <string name="plvls_login_streamer_error_channel_id_is_empty" translatable="false">channelId 为空，启动手机开播三分屏页失败！</string>
+    <string name="plvls_login_streamer_error_viewer_id_is_empty" translatable="false">viewerId 为空，启动手机开播三分屏页失败！</string>
+    <string name="plvls_login_streamer_error_viewer_name_is_empty" translatable="false">viewerName 为空，启动手机开播三分屏页失败！</string>
+    <string name="plvls_login_streamer_error_avatar_url_is_empty" translatable="false">avatarUrl 为空，启动手机开播三分屏页失败！</string>
+    <string name="plvls_login_streamer_error_actor_is_empty" translatable="false">actor 为空，启动手机开播三分屏页失败！</string>
+    <string name="plvls_login_streamer_error_user_type_is_empty" translatable="false">userType 为空，启动手机开播三分屏页失败！</string>
+    <string name="plvls_login_streamer_error_colin_mic_type_is_empty" translatable="false">colinMicType 为空，启动手机开播三分屏页失败！</string>
+
+    <string name="plvls_live_channel_info_copy_sip_phone_number_success_toast">Copy phone linkmic number success</string>
+    <string name="plvls_live_channel_info_sip_phone_number_text">Phone linkmic number {}</string>
+
+    <string name="plvls_live_member_count_hint_text">Member</string>
+    <string name="plvls_live_member_sip_text">Phone linkmic</string>
+    <string name="plvls_live_member_sip_calling_in_count_text">Calling In({})</string>
+    <string name="plvls_live_member_sip_calling_out_count_text">Calling Out({})</string>
+    <string name="plvls_live_member_sip_connected_count_text">Connected({})</string>
+
+    <string name="plvls_live_room_new_link_mic_first_intro_hint_title">New Voice Chat available</string>
+    <string name="plvls_live_room_new_link_mic_first_intro_hint_content">Click here to allow viewer requesting voice chat</string>
+
+    <string name="plvls_streamer_sharescreen_exit">Stop Sharing</string>
+    <string name="plvls_streamer_sharescreen_start">Screen Sharing</string>
+    <string name="plvls_streamer_sharescreen_float_message">Desktop message</string>
+    <string name="plvls_streamer_sharescreen_float_message_condition_hint">Valid only during screen sharing period, system \'Display on Other Applications\' permission needs to be enabled</string>
+    <string name="plvls_streamer_sharescreen_start_tip">Others can now see your screen</string>
+    <string name="plvls_streamer_sharescreen_already_stop">Sharing ended</string>
+    <string name="plvls_streamer_sharescreen_error">Screen sharing failed:&#160;</string>
+    <string name="plvls_streamer_sharescreen_need_permission">Screen sharing requires teacher authorization</string>
+    <string name="plvls_streamer_sharescreen_need_video_first">Please turn on the camera first</string>
+    <string name="plvls_streamer_remove_speaker_and_stop_screenshare">The anchor has withdrawn your permission to lecture, sharing has ended</string>
+    <string name="plvls_streamer_screenshare_start">Screen Sharing</string>
+    <string name="plvls_streamer_screenshare_stop">Stop Sharing</string>
+    <string name="plvls_streamer_screenshare_stop_only">Stop</string>
+    <string name="plvls_streamer_screenshare_ing">You are sharing your screen</string>
+    <string name="plvls_streamer_screenshare_stop_confirm">Are you sure to end screen sharing?</string>
+    <string name="plvls_float_window_permission_need">To ensure that it runs in the background, you need to authorize the floating window permissions</string>
+    <string name="plvls_float_window_permission_denied_and_not_show">Permissions are limited and the floating window will not be opened</string>
+    <string name="plvls_member_grant_paint">Grant drawing permission</string>
+    <string name="plvls_member_revoke_paint">Revoke drawing permission</string>
+</resources>

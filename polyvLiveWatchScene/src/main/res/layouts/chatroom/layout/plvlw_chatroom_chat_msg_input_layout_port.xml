@@ -1,0 +1,112 @@
+<com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/plvlw_chatroom_chat_msg_input_ly"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:background="@color/plvlw_chat_input_window_background"
+    android:clickable="true"
+    android:paddingBottom="10dp"
+    app:plv_mode="top"
+    app:plv_radius="16dp">
+
+    <android.support.constraint.ConstraintLayout
+        android:id="@+id/plvlw_chatroom_chat_msg_input_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/plvlw_chatroom_chat_msg_input_et_bg_shape"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/plvlw_chat_input_quiz_icon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/plvlw_chatroom_quiz_icon_selector_dark"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@+id/plvlw_chat_input_quiz_split"
+            android:layout_width="1dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="8dp"
+            android:background="#33333333"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/plvlw_chat_input_quiz_icon"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <EditText
+            android:id="@+id/plvlw_chatroom_chat_msg_input_et"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="@null"
+            android:gravity="start"
+            android:hint="@string/plvlw_tool_bar_chat_input_hint"
+            android:imeOptions="actionSend|flagNoFullscreen|flagNoExtractUi"
+            android:maxLength="2000"
+            android:singleLine="true"
+            android:textColor="#cc000000"
+            android:textColorHint="#66000000"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/plvlw_chat_input_quiz_split"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_goneMarginStart="0dp" />
+
+    </android.support.constraint.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/plvlw_chatroom_sel_emoji_iv"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="10dp"
+        android:padding="6dp"
+        android:src="@drawable/plvlw_chatroom_emoji_icon_selector"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chatroom_chat_msg_input_layout" />
+
+    <ImageView
+        android:id="@+id/plvlw_chatroom_sel_img_iv"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="10dp"
+        android:padding="6dp"
+        android:src="@drawable/plvlw_chatroom_sel_img"
+        app:layout_constraintStart_toEndOf="@+id/plvlw_chatroom_sel_emoji_iv"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chatroom_chat_msg_input_layout" />
+
+    <TextView
+        android:id="@+id/plvlw_chatroom_chat_msg_send_tv_port"
+        android:layout_width="60dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/plvlw_chatroom_chat_msg_send_btn_bg_land"
+        android:gravity="center"
+        android:text="@string/plv_chat_send"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chatroom_chat_msg_input_layout" />
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/plvlw_chat_recent_used_emoji_rv"
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_chatroom_sel_emoji_iv" />
+
+</com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout>

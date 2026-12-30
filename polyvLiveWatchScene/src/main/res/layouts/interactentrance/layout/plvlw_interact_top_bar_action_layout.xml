@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/plvlw_interact_top_bar_action_background"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="1dp"
+    app:plv_mode="all"
+    app:plv_radius="20dp">
+
+    <ImageView
+        android:id="@+id/plvlw_interact_top_bar_action_iv"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/plvlw_interact_top_bar_intro_icon" />
+
+    <TextView
+        android:id="@+id/plvlw_interact_top_bar_action_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:includeFontPadding="false"
+        android:textColor="@color/plvlw_interact_top_bar_action_text"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/plvlw_interact_top_bar_action_iv"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="@string/plv_live_intro_2" />
+
+</com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout>

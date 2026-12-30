@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="343dp"
+    android:layout_height="58dp">
+
+    <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundImageView
+        android:id="@+id/plvlw_previous_item_cover_Im"
+        android:layout_width="104dp"
+        android:layout_height="58dp"
+        android:scaleType="fitXY"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:plv_radius_iv="4dp" />
+
+    <TextView
+        android:id="@+id/plvlw_previous_item_title_tv"
+        android:layout_width="224dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="11111111"
+        android:textColor="@color/plvlw_neutral_light_black_80"
+        android:textSize="14sp"
+        app:layout_constraintLeft_toRightOf="@+id/plvlw_previous_item_cover_Im"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/plvlw_previous_item_startTime_tv"
+        android:layout_width="161dp"
+        android:layout_height="17dp"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/plvlw_neutral_light_black_40"
+        android:textSize="12sp"
+        app:layout_constraintLeft_toLeftOf="@+id/plvlw_previous_item_title_tv"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_previous_item_title_tv"
+        tools:text="开始时间：2020-12-12 12:30" />
+
+    <TextView
+        android:id="@+id/plvlw_previous_item_duration_tv"
+        android:layout_width="49dp"
+        android:layout_height="17dp"
+        android:layout_marginLeft="49dp"
+        android:layout_marginBottom="4dp"
+        android:gravity="end|bottom"
+        android:shadowColor="@color/plvlw_neutral_light_black_30"
+        android:shadowDx="0"
+        android:shadowDy="0.5"
+        android:shadowRadius="0"
+        android:text="00:00:00"
+        android:textColor="@color/plvlw_neutral_dark_white"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/plvlw_shape_previous_playbacking_mask"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/plvlw_previous_item_cover_Im"
+        app:layout_constraintLeft_toLeftOf="@+id/plvlw_previous_item_cover_Im"
+        app:layout_constraintRight_toRightOf="@+id/plvlw_previous_item_cover_Im"
+        app:layout_constraintTop_toTopOf="@+id/plvlw_previous_item_cover_Im"
+        tools:visibility="visible">
+
+        <com.easefun.polyv.livecommon.ui.widget.PLVWaveLoadingView
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_marginRight="2dp"
+            app:barColor="@color/plvlw_neutral_dark_white"
+            app:barCount="3"
+            app:barPadding="2dp" />
+
+        <TextView
+            android:id="@+id/plvlw_previous_item_mask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/plv_player_playing"
+            android:textColor="@color/plv_white"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+</android.support.constraint.ConstraintLayout>

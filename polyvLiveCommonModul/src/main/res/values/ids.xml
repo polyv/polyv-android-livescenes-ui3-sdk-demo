@@ -1,0 +1,32 @@
+<resources>
+
+    <!-- ID used when defining the content layout in XML. -->
+    <item name="plv_mdContent" type="id" />
+
+    <!-- ID used when defining the menu layout in XML. -->
+    <item name="plv_mdMenu" type="id" />
+
+    <!-- The ID of the content container. -->
+    <item name="plv_md__content" type="id" />
+
+    <!-- The ID of the menu container. -->
+    <item name="plv_md__menu" type="id" />
+
+    <!-- The ID of the drawer. -->
+    <item name="plv_md__drawer" type="id" />
+
+    <!-- Used with View#setTag(int) to specify a position for the active view. -->
+    <item name="plv_mdActiveViewPosition" type="id" />
+
+    <item name="plv_md__translationX" type="id" />
+
+    <item name="plv_md__translationY" type="id" />
+
+    <item name="plv_view_util_show_view_for_duration_tag" type="id" />
+    <item name="plv_view_util_popup_window_obj_tag" type="id" />
+    <item name="plv_menu_drawer_instance_tag" type="id" />
+
+    <item name="plv_sticker_text_original_size" type="id" />
+    <item name="plv_sticker_icon_original_width" type="id" />
+    <item name="plv_sticker_icon_original_height" type="id" />
+</resources>

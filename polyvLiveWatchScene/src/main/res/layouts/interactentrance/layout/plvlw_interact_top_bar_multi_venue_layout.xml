@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/plvlw_interact_top_bar_multi_venue_layout_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/plvlw_common_popup_background_port">
+
+    <TextView
+        android:id="@+id/plvlw_interact_top_bar_multi_venue_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/plvlw_interact_top_bar_multi_venue_title"
+        android:textColor="@color/plvlw_common_popup_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.easefun.polyv.livecommon.ui.widget.PLVOrientationSensibleLinearLayout
+        android:id="@+id/plvlw_interact_top_bar_multi_venue_count_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_interact_top_bar_multi_venue_title"
+        app:plv_show_on_landscape="false"
+        app:plv_show_on_portrait="true">
+
+        <TextView
+            android:id="@+id/plvlw_interact_top_bar_multi_venue_count_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/plvlw_interact_top_bar_multi_venue_count_label"
+            android:textColor="@color/plvlw_interact_top_bar_multi_venue_count_label"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/plvlw_interact_top_bar_multi_venue_count_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/plvlw_interact_top_bar_multi_venue_count"
+            android:textSize="12sp"
+            app:layout_constraintBaseline_toBaselineOf="@+id/plvlw_interact_top_bar_multi_venue_count_label"
+            app:layout_constraintStart_toEndOf="@+id/plvlw_interact_top_bar_multi_venue_count_label"
+            tools:text="10" />
+
+    </com.easefun.polyv.livecommon.ui.widget.PLVOrientationSensibleLinearLayout>
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/plvlw_interact_top_bar_multi_venue_rv"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        app:layout_goneMarginTop="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_interact_top_bar_multi_venue_count_layout" />
+
+</android.support.constraint.ConstraintLayout>

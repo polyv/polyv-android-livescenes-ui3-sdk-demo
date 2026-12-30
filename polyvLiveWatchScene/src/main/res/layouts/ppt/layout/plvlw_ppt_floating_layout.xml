@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:parentTag="android.widget.FrameLayout">
+
+    <com.easefun.polyv.livecommon.ui.widget.PLVTouchFloatingView
+        android:id="@+id/plvlw_ppt_floating_view"
+        android:layout_width="@dimen/plvlw_ppt_width"
+        android:layout_height="@dimen/plvlw_ppt_height">
+
+        <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectLayout
+            android:id="@+id/plvlw_ppt_floating_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/plvlw_ppt_floating_ly_bg_selector"
+            app:plv_mode="all"
+            app:plv_radius="8dp">
+
+            <RelativeLayout
+                android:id="@+id/plvlw_ppt_floating_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <com.easefun.polyv.livecommon.ui.widget.PLVSwitchViewAnchorLayout
+                    android:id="@+id/plvlw_ppt_switch_view_anchor"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <com.easefun.polyv.livewatch.modules.ppt.PLVLWPPTView
+                        android:id="@+id/plvlw_ppt_ppt_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+                </com.easefun.polyv.livecommon.ui.widget.PLVSwitchViewAnchorLayout>
+
+                <RelativeLayout
+                    android:id="@+id/plvlw_ppt_floating_controller"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <!--上下渐变阴影-->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="36dp"
+                        android:layout_alignParentTop="true"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/plvlw_controller_video_top_portrait_gradient" />
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="36dp"
+                        android:layout_alignParentBottom="true"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/plvlw_controller_video_bottom_portrait_gradient" />
+
+                    <!--麦克风图标-->
+                    <ImageView
+                        android:id="@+id/plvlw_ppt_mic_iv"
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginBottom="4dp"
+                        android:src="@drawable/plvlw_linkmic_iv_mic_open"
+                        android:visibility="gone" />
+                    <!--讲师昵称-->
+                    <TextView
+                        android:id="@+id/plvlw_ppt_teacher_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginBottom="4dp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:textColor="@color/plv_white"
+                        android:textSize="12sp"
+                        android:visibility="gone"
+                        android:text="@string/plv_player_lecturer"
+                        tools:text="讲师-李文" />
+
+                    <ImageView
+                        android:id="@+id/plvlw_ppt_iv_side"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginRight="4dp"
+                        android:padding="4dp"
+                        android:src="@drawable/plvlw_ppt_floating_side"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/plvlw_ppt_iv_play_pause"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginBottom="4dp"
+                        android:layout_marginLeft="4dp"
+                        android:padding="4dp"
+                        android:src="@drawable/plvlw_controller_play_and_pause_selector"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/plvlw_ppt_iv_refresh"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginBottom="4dp"
+                        android:layout_marginLeft="4dp"
+                        android:layout_toRightOf="@+id/plvlw_ppt_iv_play_pause"
+                        android:padding="4dp"
+                        android:src="@drawable/plvlw_controller_refresh_video"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/plvlw_ppt_iv_change_location"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginBottom="4dp"
+                        android:layout_marginRight="4dp"
+                        android:padding="2dp"
+                        android:src="@drawable/plvlw_ppt_floating_change_location"
+                        android:visibility="gone" />
+                </RelativeLayout>
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/plvlw_ppt_floating_full"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="center"
+                android:layout_centerInParent="true"
+                android:src="@drawable/plvlw_ppt_floating_back"
+                android:visibility="gone" />
+        </com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectLayout>
+
+
+    </com.easefun.polyv.livecommon.ui.widget.PLVTouchFloatingView>
+
+
+</merge>

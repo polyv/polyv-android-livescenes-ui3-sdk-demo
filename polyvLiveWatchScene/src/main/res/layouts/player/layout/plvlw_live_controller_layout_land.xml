@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/plvlw_parent_land_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/plvlw_controller_video_top_landscape_gradient" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="84dp"
+            android:layout_gravity="bottom"
+            android:scaleType="fitXY"
+            android:src="@drawable/plvlw_controller_video_bottom_landscape_gradient" />
+    </FrameLayout>
+
+    <Space
+        android:id="@+id/plvlw_reward_message_layout_land_anchor"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="136dp" />
+
+    <com.easefun.polyv.livewatch.modules.chatroom.widget.PLVLWRewardMessageLayout
+        android:id="@+id/plvlw_reward_message_layout_land"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/plvlw_reward_message_layout_land_anchor"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="8dp" />
+
+    <com.easefun.polyv.livewatch.modules.content.teacherinfo.PLVLWTeacherInfoLayout
+        android:id="@+id/plvlw_teacher_info_land_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" />
+
+    <com.easefun.polyv.livewatch.modules.content.interacttopbar.PLVLWInteractTopBarLayout
+        android:id="@+id/plvlw_interact_top_bar_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/plvlw_teacher_info_land_layout"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp" />
+
+    <com.easefun.polyv.livewatch.modules.content.interactsidebar.PLVLWInteractSideBarLayout
+        android:id="@+id/plvlw_interact_side_bar_layout_land"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="54dp"
+        android:layout_marginEnd="16dp" />
+
+    <com.easefun.polyv.livewatch.modules.player.widget.PLVLWPPTTurnPageLayout
+        android:id="@+id/plvlw_video_ppt_turn_page_land_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="68dp"
+        android:visibility="invisible" />
+
+    <ImageView
+        android:id="@+id/plvlw_lock_land_iv"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="8dp"
+        android:scaleType="center"
+        android:src="@drawable/plvlw_controller_unlock" />
+
+    <LinearLayout
+        android:id="@+id/plvlw_bottom_bar_land_ly"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="8dp"
+        android:layout_marginBottom="16dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/plvlw_video_pause_land_iv"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginRight="16dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_play_and_pause_selector" />
+
+        <ImageView
+            android:id="@+id/plvlw_video_refresh_land_iv"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginRight="16dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_refresh_video" />
+
+        <ImageView
+            android:id="@+id/plvlw_linkmic_fullscreen_land_iv"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginRight="16dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_linkmic_sub_selector"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/plvlw_danmu_switch_land_iv"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginRight="16dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_danmu_switch_selector"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/plvlw_danmu_setting_land_iv"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginRight="16dp"
+            android:scaleType="center"
+            android:src="@drawable/plvlw_controller_danmu_setting"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+    <com.easefun.polyv.livewatch.modules.content.toolbar.PLVLWToolBarLayout
+        android:id="@+id/plvlw_tool_bar_layout_land"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="8dp"
+        android:layout_toEndOf="@+id/plvlw_bottom_bar_land_ly" />
+
+    <com.easefun.polyv.livewatch.modules.content.interactsidebar.product.PLVLWProductPushCardLayout
+        android:id="@+id/plvlw_product_push_card_layout_land"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/plvlw_tool_bar_layout_land"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone" />
+
+    <com.easefun.polyv.livewatch.modules.player.widget.PLVLWTopBarLayout
+        android:id="@+id/plvlw_top_bar_layout_land"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="16dp" />
+
+    <ImageView
+        android:id="@+id/plvlw_live_player_controller_enter_paint_land_iv"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="56dp"
+        android:src="@drawable/plvlw_controller_paint_mode_icon"
+        android:visibility="gone"
+        tools:visibility="visible" />
+</RelativeLayout>

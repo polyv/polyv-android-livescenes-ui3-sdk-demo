@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/plvlw_common_popup_background_port">
+
+    <TextView
+        android:id="@+id/plvlw_more_switch_line_title_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/plv_player_route"
+        android:textColor="@color/plvlw_more_setting_action_popup_layout_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="27dp"
+        android:layout_marginBottom="46dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plvlw_more_switch_line_title_tv">
+
+        <LinearLayout
+            android:id="@+id/plvlw_more_switch_line_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:divider="@drawable/plv_linear_layout_divider_space_8dp"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:showDividers="middle" />
+
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>

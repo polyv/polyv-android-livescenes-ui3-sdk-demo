@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/plvlw_tool_bar_layout_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipChildren="false">
+
+    <android.support.constraint.ConstraintLayout
+        android:id="@+id/plvlw_tool_bar_chat_input_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/plvlw_tool_bar_tools_sv"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:background="@color/plvlw_tool_bar_chat_input_background"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:plv_mode="all"
+            app:plv_radius="18dp">
+
+            <ImageView
+                android:id="@+id/plvlw_tool_bar_chat_input_quiz_icon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:padding="8dp"
+                android:src="@drawable/plvlw_chatroom_quiz_icon_selector_light"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <View
+                android:id="@+id/plvlw_tool_bar_chat_input_quiz_split"
+                android:layout_width="1dp"
+                android:layout_height="14dp"
+                android:background="#28FFFFFF"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/plvlw_tool_bar_chat_input_quiz_icon"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/plvlw_tool_bar_chat_input_tv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:ellipsize="end"
+                android:hint="@string/plvlw_tool_bar_chat_input_hint"
+                android:maxLines="1"
+                android:textColor="@color/plvlw_tool_bar_chat_input_text"
+                android:textColorHint="@color/plvlw_tool_bar_chat_input_text_hint"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/plvlw_tool_bar_chat_emoji_iv"
+                app:layout_constraintStart_toEndOf="@+id/plvlw_tool_bar_chat_input_quiz_split"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_goneMarginStart="12dp" />
+
+            <ImageView
+                android:id="@+id/plvlw_tool_bar_chat_emoji_iv"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:padding="8dp"
+                android:src="@drawable/plvlw_tool_bar_chat_emoji_icon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectConstraintLayout>
+
+        <com.easefun.polyv.livecommon.ui.widget.PLVRoundRectGradientTextView
+            android:id="@+id/plvlw_tool_bar_chat_input_quiz_new_message_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:includeFontPadding="false"
+            android:paddingHorizontal="4dp"
+            android:paddingVertical="2dp"
+            android:text="新消息"
+            android:textColor="#FFFFFF"
+            android:textSize="8dp"
+            android:translationY="-2dp"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:plvBottomLeftRadius="1dp"
+            app:plvBottomRightRadius="6dp"
+            app:plvGradientMiddleColor="#FF5252"
+            app:plvTopLeftRadius="6dp"
+            app:plvTopRightRadius="6dp"
+            tools:visibility="visible" />
+
+    </android.support.constraint.ConstraintLayout>
+
+    <com.easefun.polyv.livecommon.ui.widget.scrollview.PLVMaxWidthHorizontalScrollView
+        android:id="@+id/plvlw_tool_bar_tools_sv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:clipChildren="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:plv_max_width="212dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="8dp"
+            android:clipChildren="false"
+            android:divider="@drawable/plv_linear_layout_divider_space_8dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:showDividers="middle">
+
+            <ImageView
+                android:id="@+id/plvlw_tool_bar_more_iv"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/plvlw_tool_bar_more_icon" />
+
+            <com.easefun.polyv.livewatch.modules.linkmic.PLVLWLinkMicControlLayout
+                android:id="@+id/plvlw_tool_bar_linkmic_ly"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/plvlw_tool_bar_reward_iv"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/plvlw_tool_bar_reward_icon" />
+
+            <ImageView
+                android:id="@+id/plvlw_tool_bar_shopping_iv"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/plvlw_tool_bar_shopping_icon" />
+
+            <ImageView
+                android:id="@+id/plvlw_tool_bar_playback_list_iv"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/plvlw_tool_bar_playback_list_icon"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <android.support.constraint.ConstraintLayout
+                android:id="@+id/plvlw_tool_bar_like_layout"
+                android:layout_width="36dp"
+                android:layout_height="36dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/plvlw_tool_bar_like_icon"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.easefun.polyv.livecommon.ui.widget.PLVRoundRectGradientTextView
+                    android:id="@+id/plvlw_tool_bar_like_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:minWidth="26dp"
+                    android:paddingHorizontal="4dp"
+                    android:paddingVertical="1dp"
+                    android:text="0"
+                    android:textColor="@color/plvlw_tool_bar_like_count_foreground"
+                    android:textSize="8dp"
+                    android:translationY="-3dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:plvGradientEndColor="@color/plvlw_tool_bar_like_count_background"
+                    app:plvGradientStartColor="@color/plvlw_tool_bar_like_count_background"
+                    app:plvRadius="6dp"
+                    tools:text="6.6w" />
+
+            </android.support.constraint.ConstraintLayout>
+
+        </LinearLayout>
+
+    </com.easefun.polyv.livecommon.ui.widget.scrollview.PLVMaxWidthHorizontalScrollView>
+
+</android.support.constraint.ConstraintLayout>
