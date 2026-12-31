@@ -1,6 +1,6 @@
 package com.easefun.polyv.livewatch.modules.player;
 
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 import android.util.Pair;
 import android.view.ViewGroup;
 

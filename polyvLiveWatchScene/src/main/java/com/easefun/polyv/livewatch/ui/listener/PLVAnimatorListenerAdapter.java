@@ -2,7 +2,7 @@ package com.easefun.polyv.livewatch.ui.listener;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 
 public class PLVAnimatorListenerAdapter extends AnimatorListenerAdapter {
 

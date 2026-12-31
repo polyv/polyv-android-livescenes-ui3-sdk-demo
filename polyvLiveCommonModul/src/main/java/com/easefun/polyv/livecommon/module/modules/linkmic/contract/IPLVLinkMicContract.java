@@ -1,6 +1,6 @@
 package com.easefun.polyv.livecommon.module.modules.linkmic.contract;
 
-import android.arch.lifecycle.LiveData;
+import androidx.lifecycle.LiveData;
 import android.content.Context;
 import android.view.SurfaceView;
 import android.view.TextureView;

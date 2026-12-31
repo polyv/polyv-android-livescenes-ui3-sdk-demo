@@ -1,8 +1,8 @@
 package com.easefun.polyv.livewatch.modules.player.controller
 
 import android.app.Activity
-import android.arch.lifecycle.LifecycleOwner
-import android.arch.lifecycle.Observer
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.Observer
 import android.content.Context
 import android.content.res.Configuration
 import android.graphics.drawable.Drawable

@@ -1,6 +1,6 @@
 package com.easefun.polyv.livewatch.modules.ppt;
 
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 import android.view.View;
 
 import com.easefun.polyv.livecommon.module.utils.layout.IPLVBaseLayout;

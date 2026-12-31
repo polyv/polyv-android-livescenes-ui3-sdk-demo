@@ -1,6 +1,6 @@
 package com.easefun.polyv.streameralone.modules.beauty.adapter.vo;
 
-import android.arch.lifecycle.LiveData;
+import androidx.lifecycle.LiveData;
 
 import com.plv.beauty.api.options.IPLVBeautyOption;
 

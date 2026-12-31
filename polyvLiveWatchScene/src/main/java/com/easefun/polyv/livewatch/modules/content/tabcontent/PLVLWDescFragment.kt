@@ -1,11 +1,11 @@
 package com.easefun.polyv.livewatch.modules.content.tabcontent
 
-import android.arch.lifecycle.LifecycleOwner
-import android.arch.lifecycle.Observer
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.Observer
 import android.content.Context
 import android.graphics.Color
 import android.os.Bundle
-import android.support.v7.widget.AppCompatTextView
+import androidx.appcompat.widget.AppCompatTextView
 import android.util.AttributeSet
 import android.util.Log
 import android.view.LayoutInflater

@@ -2,9 +2,9 @@ package com.easefun.polyv.livestreamer.modules.streamer.position;
 
 import static com.plv.foundationsdk.utils.PLVSugarUtil.nullable;
 
-import android.arch.lifecycle.LiveData;
-import android.arch.lifecycle.MutableLiveData;
-import android.support.annotation.Nullable;
+import androidx.lifecycle.LiveData;
+import androidx.lifecycle.MutableLiveData;
+import androidx.annotation.Nullable;
 
 import com.easefun.polyv.livecommon.module.utils.PLVViewSwitcher;
 import com.easefun.polyv.livecommon.ui.widget.PLVSwitchViewAnchorLayout;

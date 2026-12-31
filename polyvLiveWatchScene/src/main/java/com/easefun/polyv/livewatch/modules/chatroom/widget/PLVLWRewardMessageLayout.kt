@@ -6,8 +6,8 @@ import android.app.Activity
 import android.content.Context
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
-import android.support.annotation.ColorInt
-import android.support.constraint.Guideline
+import androidx.annotation.ColorInt
+import androidx.constraintlayout.widget.Guideline
 import android.util.AttributeSet
 import android.view.LayoutInflater
 import android.view.View

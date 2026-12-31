@@ -1,7 +1,7 @@
 package com.easefun.polyv.livestreamer.modules.chatroom.utils;
 
 import android.graphics.drawable.Drawable;
-import android.support.v4.view.ViewPager;
+import androidx.viewpager.widget.ViewPager;
 import android.text.Spannable;
 import android.text.SpannableStringBuilder;
 import android.text.style.ImageSpan;

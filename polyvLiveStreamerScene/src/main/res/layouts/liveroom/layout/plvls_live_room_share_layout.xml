@@ -24,7 +24,7 @@
             app:plv_radius="8dp" />
     </FrameLayout>
 
-    <android.support.constraint.ConstraintLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="276dp"
         android:layout_height="match_parent"
         tools:background="#1B202D">
@@ -35,7 +35,7 @@
             android:layout_height="match_parent"
             app:plv_blurOverlayColor="#DF1B202D" />
 
-        <android.support.constraint.ConstraintLayout
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:paddingStart="0dp"
@@ -172,7 +172,7 @@
                 </LinearLayout>
             </GridLayout>
 
-        </android.support.constraint.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
 
         <View
             android:id="@+id/plvls_share_exit_separator"
@@ -198,5 +198,5 @@
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintLeft_toLeftOf="parent"
             app:layout_constraintRight_toRightOf="parent" />
-    </android.support.constraint.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 </LinearLayout>

@@ -3,9 +3,9 @@ package com.easefun.polyv.livewatch.modules.chatroom.adapter.item
 import android.content.Context
 import android.graphics.LinearGradient
 import android.graphics.Shader
-import android.support.v4.content.ContextCompat
-import android.support.v7.widget.AppCompatTextView
-import android.support.v7.widget.RecyclerView
+import androidx.core.content.ContextCompat
+import androidx.appcompat.widget.AppCompatTextView
+import androidx.recyclerview.widget.RecyclerView
 import android.text.SpannableStringBuilder
 import android.util.AttributeSet
 import android.view.LayoutInflater

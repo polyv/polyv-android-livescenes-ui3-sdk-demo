@@ -2,7 +2,7 @@ package com.easefun.polyv.streameralone.modules.streamer.overlay
 
 import android.app.Activity
 import android.content.Context
-import android.support.v7.widget.AppCompatSeekBar
+import androidx.appcompat.widget.AppCompatSeekBar
 import android.util.AttributeSet
 import android.view.LayoutInflater
 import android.widget.FrameLayout

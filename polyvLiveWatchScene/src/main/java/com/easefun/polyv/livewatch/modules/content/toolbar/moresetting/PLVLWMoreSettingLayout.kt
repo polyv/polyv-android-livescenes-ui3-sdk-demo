@@ -1,6 +1,6 @@
 package com.easefun.polyv.livewatch.modules.content.toolbar.moresetting
 
-import android.arch.lifecycle.LifecycleOwner
+import androidx.lifecycle.LifecycleOwner
 import android.content.Context
 import android.util.AttributeSet
 import android.view.LayoutInflater

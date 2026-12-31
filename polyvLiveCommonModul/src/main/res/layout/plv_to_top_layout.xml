@@ -12,7 +12,7 @@
         android:layout_height="match_parent"
         app:plv_blurOverlayColor="#cc1D2129" />
 
-    <android.support.v4.view.ViewPager
+    <androidx.viewpager.widget.ViewPager
         android:id="@+id/message_vp"
         android:layout_width="245dp"
         android:layout_height="42dp"

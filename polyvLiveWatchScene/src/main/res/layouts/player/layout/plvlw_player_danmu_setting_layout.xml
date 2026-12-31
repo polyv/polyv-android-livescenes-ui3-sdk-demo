@@ -12,7 +12,7 @@
         android:background="@color/plvlw_neutral_light_black_80"
         app:plv_radius="8dp">
 
-        <android.support.constraint.ConstraintLayout
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_gravity="center_vertical"
             android:layout_marginLeft="24dp"
             android:layout_marginRight="4dp"
@@ -66,7 +66,7 @@
                 android:textSize="14sp"
                 android:textColor="@color/plvlw_neutral_dark_white"/>
 
-        </android.support.constraint.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
 
 
     </com.easefun.polyv.livecommon.ui.widget.roundview.PLVRoundRectFrameLayout>

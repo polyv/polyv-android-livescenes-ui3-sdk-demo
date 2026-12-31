@@ -2,7 +2,7 @@ package com.easefun.polyv.livecommon.module.utils.water;
 
 import android.graphics.*;
 import android.graphics.drawable.Drawable;
-import android.support.annotation.NonNull;
+import androidx.annotation.NonNull;
 
 import com.plv.thirdpart.blankj.utilcode.util.ConvertUtils;
 

@@ -1,7 +1,7 @@
 package com.easefun.polyv.livestreamer.modules.document.popuplist.holder;
 
-import android.support.annotation.IntRange;
-import android.support.v7.widget.RecyclerView;
+import androidx.annotation.IntRange;
+import androidx.recyclerview.widget.RecyclerView;
 import android.view.View;
 
 import com.easefun.polyv.livestreamer.modules.document.popuplist.vo.PLVLSPptVO;

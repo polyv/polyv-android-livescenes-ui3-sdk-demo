@@ -1,7 +1,7 @@
 package com.easefun.polyv.livewatch.modules.chatroom.adapter
 
-import android.support.v7.util.DiffUtil
-import android.support.v7.widget.RecyclerView
+import androidx.recyclerview.widget.DiffUtil
+import androidx.recyclerview.widget.RecyclerView
 import android.view.ViewGroup
 import com.easefun.polyv.livecommon.ui.widget.itemview.PLVBaseViewData
 import com.easefun.polyv.livewatch.modules.chatroom.adapter.item.ChatItemActionCallback

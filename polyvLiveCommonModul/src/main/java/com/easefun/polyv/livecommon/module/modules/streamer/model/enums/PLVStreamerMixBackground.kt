@@ -1,6 +1,6 @@
 package com.easefun.polyv.livecommon.module.modules.streamer.model.enums
 
-import android.support.annotation.StringRes
+import androidx.annotation.StringRes
 import com.easefun.polyv.livecommon.R
 
 /**

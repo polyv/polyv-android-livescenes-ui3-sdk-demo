@@ -5,12 +5,12 @@ import static com.easefun.polyv.livecommon.module.config.PLVLiveScene.PORTRAIT;
 import static com.plv.foundationsdk.utils.PLVSugarUtil.nullable;
 
 import android.app.ProgressDialog;
-import android.arch.lifecycle.Observer;
+import androidx.lifecycle.Observer;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.os.Bundle;
-import android.support.annotation.Nullable;
-import android.support.v7.widget.SwitchCompat;
+import androidx.annotation.Nullable;
+import androidx.appcompat.widget.SwitchCompat;
 import android.text.Editable;
 import android.text.TextUtils;
 import android.text.TextWatcher;

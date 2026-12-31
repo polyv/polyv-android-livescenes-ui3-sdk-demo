@@ -1,6 +1,6 @@
 package com.easefun.polyv.livestreamer.modules.document.popuplist.enums;
 
-import android.support.annotation.IntDef;
+import androidx.annotation.IntDef;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;

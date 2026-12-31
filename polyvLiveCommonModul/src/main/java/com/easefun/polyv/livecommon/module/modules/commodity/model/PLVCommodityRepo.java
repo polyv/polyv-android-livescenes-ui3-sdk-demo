@@ -1,6 +1,6 @@
 package com.easefun.polyv.livecommon.module.modules.commodity.model;
 
-import android.support.annotation.NonNull;
+import androidx.annotation.NonNull;
 
 import com.easefun.polyv.livecommon.module.modules.commodity.model.vo.PLVCommodityProductVO;
 import com.easefun.polyv.livecommon.module.modules.socket.PLVSocketMessage;

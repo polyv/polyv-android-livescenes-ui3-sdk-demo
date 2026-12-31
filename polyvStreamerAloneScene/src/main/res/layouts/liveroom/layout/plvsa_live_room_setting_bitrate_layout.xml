@@ -18,7 +18,7 @@
         android:textColor="#F0F1F5"
         android:textSize="18sp" />
 
-    <android.support.v7.widget.RecyclerView
+    <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/plvsa_setting_bitrate_rv"
         android:layout_width="match_parent"
         android:layout_height="0dp"

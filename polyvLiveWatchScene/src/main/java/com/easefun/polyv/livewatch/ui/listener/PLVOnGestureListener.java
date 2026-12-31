@@ -1,6 +1,6 @@
 package com.easefun.polyv.livewatch.ui.listener;
 
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 import android.view.GestureDetector;
 import android.view.MotionEvent;
 

@@ -1,7 +1,7 @@
 package com.easefun.polyv.livewatch.modules.layer
 
-import android.arch.lifecycle.LifecycleOwner
-import android.arch.lifecycle.Observer
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.Observer
 import android.content.Context
 import android.util.AttributeSet
 import android.view.View

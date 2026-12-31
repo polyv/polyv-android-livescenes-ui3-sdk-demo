@@ -37,7 +37,7 @@
             android:focusable="true" />
     </LinearLayout>
 
-    <android.support.v4.view.ViewPager
+    <androidx.viewpager.widget.ViewPager
         android:id="@+id/plvls_chatroom_emotion_vp"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -48,7 +48,7 @@
         android:layout_above="@id/plvls_emoji_tab_ll"
         android:layout_toLeftOf="@+id/plvls_chatroom_msg_delete_iv" />
 
-    <android.support.v4.view.ViewPager
+    <androidx.viewpager.widget.ViewPager
         android:id="@+id/plvls_chatroom_emoji_vp"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

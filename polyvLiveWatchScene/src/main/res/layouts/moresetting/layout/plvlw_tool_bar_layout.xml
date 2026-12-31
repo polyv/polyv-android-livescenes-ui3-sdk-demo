@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/plvlw_tool_bar_layout_root"
@@ -7,7 +7,7 @@
     android:layout_height="wrap_content"
     android:clipChildren="false">
 
-    <android.support.constraint.ConstraintLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/plvlw_tool_bar_chat_input_layout"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -101,7 +101,7 @@
             app:plvTopRightRadius="6dp"
             tools:visibility="visible" />
 
-    </android.support.constraint.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
     <com.easefun.polyv.livecommon.ui.widget.scrollview.PLVMaxWidthHorizontalScrollView
         android:id="@+id/plvlw_tool_bar_tools_sv"
@@ -156,7 +156,7 @@
                 android:visibility="gone"
                 tools:visibility="visible" />
 
-            <android.support.constraint.ConstraintLayout
+            <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/plvlw_tool_bar_like_layout"
                 android:layout_width="36dp"
                 android:layout_height="36dp">
@@ -193,10 +193,10 @@
                     app:plvRadius="6dp"
                     tools:text="6.6w" />
 
-            </android.support.constraint.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
 
         </LinearLayout>
 
     </com.easefun.polyv.livecommon.ui.widget.scrollview.PLVMaxWidthHorizontalScrollView>
 
-</android.support.constraint.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

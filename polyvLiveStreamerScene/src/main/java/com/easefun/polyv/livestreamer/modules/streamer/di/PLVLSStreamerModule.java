@@ -1,6 +1,6 @@
 package com.easefun.polyv.livestreamer.modules.streamer.di;
 
-import android.support.annotation.NonNull;
+import androidx.annotation.NonNull;
 
 import com.easefun.polyv.livestreamer.modules.streamer.position.PLVLSStreamerViewPositionManager;
 import com.plv.foundationsdk.component.di.PLVDependModule;

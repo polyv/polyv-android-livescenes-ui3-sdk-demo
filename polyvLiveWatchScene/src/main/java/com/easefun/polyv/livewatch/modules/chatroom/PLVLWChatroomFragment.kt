@@ -1,12 +1,12 @@
 package com.easefun.polyv.livewatch.modules.chatroom
 
-import android.arch.lifecycle.LifecycleOwner
-import android.arch.lifecycle.Observer
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.Observer
 import android.graphics.Color
 import android.os.Bundle
-import android.support.constraint.Barrier
-import android.support.constraint.ConstraintLayout
-import android.support.constraint.Guideline
+import androidx.constraintlayout.widget.Barrier
+import androidx.constraintlayout.widget.ConstraintLayout
+import androidx.constraintlayout.widget.Guideline
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup

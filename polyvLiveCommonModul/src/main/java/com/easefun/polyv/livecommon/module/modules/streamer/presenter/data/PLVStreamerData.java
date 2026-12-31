@@ -2,8 +2,8 @@ package com.easefun.polyv.livecommon.module.modules.streamer.presenter.data;
 
 import static net.polyv.android.common.libs.lang.state.MutableStateKt.mutableStateOf;
 
-import android.arch.lifecycle.LiveData;
-import android.arch.lifecycle.MutableLiveData;
+import androidx.lifecycle.LiveData;
+import androidx.lifecycle.MutableLiveData;
 
 import com.plv.linkmic.PLVLinkMicConstant;
 import com.plv.linkmic.model.PLVNetworkStatusVO;

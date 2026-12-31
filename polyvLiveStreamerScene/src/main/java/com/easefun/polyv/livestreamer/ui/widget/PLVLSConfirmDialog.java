@@ -1,7 +1,7 @@
 package com.easefun.polyv.livestreamer.ui.widget;
 
 import android.content.Context;
-import android.support.annotation.NonNull;
+import androidx.annotation.NonNull;
 import android.view.View;
 
 import com.easefun.polyv.livecommon.ui.widget.PLVConfirmDialog;

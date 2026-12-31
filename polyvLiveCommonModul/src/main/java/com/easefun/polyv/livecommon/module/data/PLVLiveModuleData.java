@@ -1,7 +1,7 @@
 package com.easefun.polyv.livecommon.module.data;
 
-import android.arch.lifecycle.LifecycleOwner;
-import android.arch.lifecycle.MutableLiveData;
+import androidx.lifecycle.LifecycleOwner;
+import androidx.lifecycle.MutableLiveData;
 import android.content.Context;
 
 import com.easefun.polyv.livecommon.module.modules.player.live.enums.PLVLiveStateEnum;

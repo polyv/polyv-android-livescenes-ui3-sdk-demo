@@ -1,13 +1,13 @@
 package com.easefun.polyv.livewatch.modules.content.toolbar
 
 import android.app.Activity
-import android.arch.lifecycle.LifecycleOwner
-import android.arch.lifecycle.Observer
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.Observer
 import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
-import android.support.constraint.ConstraintLayout
-import android.support.v4.app.Fragment
+import androidx.constraintlayout.widget.ConstraintLayout
+import androidx.fragment.app.Fragment
 import android.util.AttributeSet
 import android.util.Pair
 import android.view.LayoutInflater

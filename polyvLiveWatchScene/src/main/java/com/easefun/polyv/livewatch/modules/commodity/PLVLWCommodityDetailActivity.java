@@ -3,7 +3,7 @@ package com.easefun.polyv.livewatch.modules.commodity;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 
 import com.easefun.polyv.livecommon.module.modules.player.floating.PLVFloatingPlayerConfig;
 import com.easefun.polyv.livecommon.ui.window.PLVSimpleWebViewActivity;

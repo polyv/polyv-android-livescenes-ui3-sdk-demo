@@ -1,6 +1,6 @@
 package com.easefun.polyv.livewatch.modules.linkmic;
 
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 import android.view.ViewGroup;
 
 import com.easefun.polyv.livecommon.module.utils.PLVViewSwitcher;

@@ -9,7 +9,7 @@ import static com.easefun.polyv.livecommon.module.utils.PLVLanguageUtil.LANGUAGE
 
 import android.app.Activity;
 import android.content.DialogInterface;
-import android.support.v7.app.AlertDialog;
+import androidx.appcompat.app.AlertDialog;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.PopupWindow;
